@@ -7,7 +7,7 @@ built = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
 html = f"""<!DOCTYPE html>
 <html>
-<head><title>My CI/CD Practice, LWA !  Dec 30, 2026 ???</title></head>
+<head><title>My CI/CD Practice, LWA !  Dec 30, 2026 ???  MBW</title></head>
 <body>
   <h1>Hello from my pipeline!</h1>
   <p>Python says 2 + 3 = {result}</p>
