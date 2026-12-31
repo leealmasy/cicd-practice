@@ -1,0 +1,20 @@
+from datetime import datetime, timezone
+from pathlib import Path
+from test_calc import add
+
+result = add(2, 3)
+built = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+
+html = f"""<!DOCTYPE html>
+<html>
+<head><title>My CI/CD Practice</title></head>
+<body>
+  <h1>Hello from my pipeline!</h1>
+  <p>Python says 2 + 3 = {result}</p>
+  <p>Built: {built}</p>
+</body>
+</html>
+"""
+
+Path("site").mkdir(exist_ok=True)
+Path("site/index.html").write_text(html)
