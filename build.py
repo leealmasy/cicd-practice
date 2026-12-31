@@ -11,7 +11,7 @@ html = f"""<!DOCTYPE html>
 <head><title>My CI/CD Practice, LWA !  Dec 30, 2026 ???  MBW</title></head>
 <body>
   <h1>Hello from my pipeline!  MBW !!!!</h1>
-  <p>Python says 2 + 3 = {result}</p>
+  <p>Python says, factorials:  = {result}</p>
   <p>Built: {built}</p>
 </body>
 </html>
