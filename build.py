@@ -2,7 +2,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from test_calc import add
 
-result = add(2, 3)
+#result = add(2, 3)
+result = fac(7)
 built = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
 html = f"""<!DOCTYPE html>
