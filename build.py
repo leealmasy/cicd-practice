@@ -1,6 +1,6 @@
 from datetime import datetime, timezone
 from pathlib import Path
-from test_calc import add
+from test_calc import fac
 
 #result = add(2, 3)
 result = fac(7)
